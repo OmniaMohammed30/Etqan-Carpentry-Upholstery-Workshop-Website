@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etqan | إتقان</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="Home.html" class="logo-link" aria-label="Etqan">
+      <!-- LOGO: replace src with your logo file -->
+      <div class="media logo-media logo"><img src="images/logo.jpeg" alt="Etqan logo"><span class="logo-txt" hidden>إتقان</span></div>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="Home.html" aria-current="page" data-en="Home" data-ar="الرئيسية"></a></li>
+        <li><a href="about.html" data-en="About us" data-ar="من نحن"></a></li>
+        <li class="dd">
+          <button class="dd-btn" type="button" aria-expanded="false" aria-controls="catMenu"><span data-en="Categories" data-ar="الأقسام"></span> ▾</button>
+          <ul class="dd-menu" id="catMenu">
+            <li><a href="living-room.html" data-en="Living-room Suite" data-ar="الأنتريه"></a></li>
+            <li><a href="corner-sofa.html" data-en="Corner Sofa" data-ar="ركنة"></a></li>
+            <li><a href="saloon.html" data-en="Saloon" data-ar="صالون"></a></li>
+            <li><a href="dining-chairs.html" data-en="Dining Chairs" data-ar="كراسي سفرة"></a></li>
+            <li><a href="curtains.html" data-en="Curtains" data-ar="ستائر"></a></li>
+            <li><a href="beds.html" data-en="Beds" data-ar="سراير"></a></li>
+            <li><a href="renovation.html" data-en="Renovation" data-ar="التجديد"></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <button class="btn lang" id="langBtn" type="button" data-en="العربية" data-ar="English"></button>
+      <a class="btn dark" href="order.html">✉ <span data-en="Start Your Order" data-ar="ابدأ طلبك"></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap hero" id="about">
+    <div>
+      <small data-en="Carpentry &amp; upholstery workshop – Fayoum" data-ar="ورشة نجارة وتنجيد – الفيوم"></small>
+      <h1 data-en="Etqan: 50 years of true craftsmanship for furniture that suits your home" data-ar="«إتقان»... خمسون عاماً من الحرفة الأصيلة لأثاث يليق ببيتك"></h1>
+      <p data-en="For over fifty years in Fayoum, we have built and renewed furniture with great care and carefully chosen fabrics, so your pieces stay beautiful for years." data-ar="منذ أكثر من خمسين عاماً في الفيوم، نصنع ونجدد الأثاث بعناية تامة وبأقمشة وخامات مختارة، لتبقى قطعك جميلة لسنوات طويلة."></p>
+      <div class="stat-big"><b>50+</b><span data-en="years of experience" data-ar="عاماً من الخبرة"></span></div>
+    </div>
+    <!-- HERO IMAGE: replace src -->
+    <figure class="media" data-alt-en="Carpentry &amp; upholstery workshop – Fayoum" data-alt-ar="ورشة نجارة وتنجيد – الفيوم">
+      <img src="images/hero.jpg" alt="">
+    </figure>
+  </div>
+
+  <section id="categories">
+    <div class="wrap">
+      <h2 data-en="Seven categories, each piece with its own story" data-ar="سبعة أقسام، ولكل قطعة حكايتها"></h2>
+      <p class="sub" data-en="Pick a category to browse our work and start an order." data-ar="اختر القسم لتتصفح الأعمال وتبدأ طلبك."></p>
+      <div class="cats">
+        <a class="cat" href="living-room.html"><i>1</i><b data-en="Living-room Suite" data-ar="الأنتريه"></b><span data-en="A complete living set" data-ar="طقم معيشة متكامل"></span></a>
+        <a class="cat" href="corner-sofa.html"><i>2</i><b data-en="Corner Sofa" data-ar="ركنة"></b><span data-en="Comfortable seating" data-ar="مساحة جلوس مريحة"></span></a>
+        <a class="cat" href="saloon.html"><i>3</i><b data-en="Saloon" data-ar="صالون"></b><span data-en="Classic elegance" data-ar="فخامة كلاسيكية"></span></a>
+        <a class="cat" href="dining-chairs.html"><i>4</i><b data-en="Dining Chairs" data-ar="كراسي سفرة"></b><span data-en="Comfort and style" data-ar="راحة وأناقة"></span></a>
+        <a class="cat" href="curtains.html"><i>5</i><b data-en="Curtains" data-ar="ستائر"></b><span data-en="Selected fabrics" data-ar="أقمشة مختارة"></span></a>
+        <a class="cat" href="beds.html"><i>6</i><b data-en="Beds" data-ar="سراير"></b><span data-en="Durable designs" data-ar="تصاميم متينة"></span></a>
+        <a class="cat" href="renovation.html"><i>7</i><b data-en="Renovation" data-ar="التجديد"></b><span data-en="New life for your pieces" data-ar="حياة جديدة لقطعك"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <h2 data-en="Why customers trust us" data-ar="لماذا يثق بنا عملاؤنا"></h2>
+      <ul>
+        <li><b>50+</b><span data-en="years of experience" data-ar="عاماً من الخبرة"></span></li>
+        <li><b>100%</b><span data-en="handcrafted" data-ar="صناعة يدوية"></span></li>
+        <li><b data-en="Every piece" data-ar="كل قطعة"></b><span data-en="backed by craft" data-ar="بضمان الإتقان"></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="work" class="work">
+    <div class="wrap">
+      <h2 data-en="Featured work" data-ar="من أعمالنا"></h2>
+      <div class="work-grid">
+        <!-- WORK IMAGES: replace src -->
+        <figure class="media" data-alt-en="Velvet corner sofa" data-alt-ar="ركنة مخملية"><img src="images/work-1.jpg" alt=""></figure>
+        <figure class="media" data-alt-en="Classic saloon" data-alt-ar="صالون كلاسيكي"><img src="images/work-2.jpg" alt=""></figure>
+        <figure class="media" data-alt-en="Sofa renovation" data-alt-ar="تجديد كنبة"><img src="images/work-3.jpg" alt=""></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="order">
+    <div class="wrap">
+      <h2 data-en="Every piece deserves a second chance." data-ar="لكل قطعة فرصة ثانية."></h2>
+      <p class="sub" data-en="Start your order with the workshop assistant in minutes." data-ar="ابدأ طلبك مع مساعد الورشة في دقائق."></p>
+      <a class="btn dark" href="order.html">✉ <span data-en="Start Your Order" data-ar="ابدأ طلبك"></span></a>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div><div class="media logo"><img src="images/logo.jpeg" alt="Etqan logo"><span class="logo-txt" hidden>إتقان</span></div></div>
+    <div>
+      <h3 data-en="Quick links" data-ar="روابط سريعة"></h3>
+      <ul>
+        <li><a href="Home.html" data-en="Home" data-ar="الرئيسية"></a></li>
+        <li><a href="about.html" data-en="About us" data-ar="من نحن"></a></li>
+        <li><a href="Home.html#categories" data-en="Categories" data-ar="الأقسام"></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-en="Categories" data-ar="الأقسام"></h3>
+      <ul>
+        <li><a href="living-room.html" data-en="Living-room Suite" data-ar="الأنتريه"></a></li>
+        <li><a href="corner-sofa.html" data-en="Corner Sofa" data-ar="ركنة"></a></li>
+        <li><a href="saloon.html" data-en="Saloon" data-ar="صالون"></a></li>
+        <li><a href="dining-chairs.html" data-en="Dining Chairs" data-ar="كراسي سفرة"></a></li>
+        <li><a href="curtains.html" data-en="Curtains" data-ar="ستائر"></a></li>
+        <li><a href="beds.html" data-en="Beds" data-ar="سراير"></a></li>
+        <li><a href="renovation.html" data-en="Renovation" data-ar="التجديد"></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-en="Call us" data-ar="اتصل بنا"></h3>
+      <ul>
+        <li>☎ <bdi>01X XXXX XXXX</bdi></li>
+        <li>◉ <span data-en="Fayoum, Egypt" data-ar="الفيوم، مصر"></span></li>
+        <li>© <span data-en="Etqan – All rights reserved" data-ar="إتقان – كل الحقوق محفوظة"></span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="home.js"></script>
+</body>
+</html>
