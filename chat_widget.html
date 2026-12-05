@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Widget</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Chat Button -->
+    <button id="chat-toggle" class="chat-toggle">
+        💬
+    </button>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window">
+
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div>
+                <h3>AI Assistant</h3>
+                <span>We're here to help!</span>
+            </div>
+
+            <button id="close-chat" class="close-chat">
+                &times;
+            </button>
+        </div>
+
+        <!-- Messages Area -->
+        <div id="chat-messages" class="chat-messages">
+
+            <div class="message bot-message">
+                Hello! 👋 Welcome to our store.
+                How can I help you today?
+            </div>
+
+        </div>
+
+        <!-- Message Input -->
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Type your message..."
+            >
+
+            <button id="send-button">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
